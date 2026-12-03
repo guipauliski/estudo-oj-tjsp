@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estudo OJ TJSP</title>
+<meta name="description" content="Flashcards e Lei Seca para Oficial de Justiça TJSP, offline.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#7a1f2b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Estudo OJ">
+<style>
+:root{--bg:#fbfaf7;--bar:#fff;--ink:#1d1c1a;--mute:#6b675f;--line:#e6e2d9;--acc:#7a1f2b}
+@media (prefers-color-scheme:dark){:root{--bg:#171614;--bar:#1d1c19;--ink:#ece9e2;--mute:#a29d93;--line:#2e2c28;--acc:#e0848f}}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+body{display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
+.views{flex:1;position:relative;min-height:0}
+iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--bg);visibility:hidden}
+iframe.on{visibility:visible}
+nav{display:grid;grid-template-columns:1fr 1fr;background:var(--bar);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{font:600 13px/1.2 inherit;font-family:inherit;background:none;border:0;color:var(--mute);padding:8px 4px 9px;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+nav button svg{width:24px;height:24px}
+nav button[aria-selected="true"]{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="views">
+  <iframe id="v-fc" title="Flashcards" data-src="flashcards.html"></iframe>
+  <iframe id="v-ls" title="Lei Seca" data-src="leiseca.html"></iframe>
+</div>
+<nav role="tablist">
+  <button role="tab" data-v="v-fc" aria-selected="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 6V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"/></svg>
+    Flashcards
+  </button>
+  <button role="tab" data-v="v-ls" aria-selected="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M8 7h8M8 10.5h6"/></svg>
+    Lei Seca
+  </button>
+</nav>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('nav button'));
+  function show(id){
+    tabs.forEach(function(t){
+      var on=t.dataset.v===id, f=document.getElementById(t.dataset.v);
+      t.setAttribute('aria-selected',on);
+      f.classList.toggle('on',on);
+      if(on&&!f.src)f.src=f.dataset.src;   // carrega só quando aberto pela 1ª vez
+    });
+    try{localStorage.setItem('estudo-oj-aba',id)}catch(e){}
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.v)})});
+  var start='v-fc';try{start=localStorage.getItem('estudo-oj-aba')||start}catch(e){}
+  if(!document.getElementById(start))start='v-fc';
+  show(start);
+  if('serviceWorker' in navigator){
+    window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
+  }
+})();
+</script>
+</body>
+</html>

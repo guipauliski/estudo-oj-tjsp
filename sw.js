@@ -1,6 +1,6 @@
 // Guarda tudo no aparelho para o app abrir sem internet.
 // Ao atualizar o conteúdo, troque a versão abaixo para o celular baixar de novo.
-const CACHE = 'estudo-oj-v1';
+const CACHE = 'estudo-oj-v2';
 const FILES = [
   './',
   'index.html',

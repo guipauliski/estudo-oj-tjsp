@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Áudios – Oficial de Justiça TJSP</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d2433;--mute:#6b7280;--acc:#7a1f2b;--acc-soft:#f3e3e5;--line:#e5e1d8;--ok:#2f7d4f}
+@media (prefers-color-scheme:dark){:root{--bg:#14161b;--card:#1e2128;--ink:#e8e6e1;--mute:#9aa0aa;--acc:#e0848f;--acc-soft:#3a2327;--line:#2e323b;--ok:#6cc08f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:190px}
+header{padding:16px 16px 4px;max-width:760px;margin:0 auto}
+h1{font-size:19px;margin:0 0 2px}
+.sub{color:var(--mute);font-size:13px}
+main{max-width:760px;margin:0 auto;padding:4px 16px 24px}
+.tabs{display:flex;gap:8px;margin:12px 0}
+.tabs button{flex:1;font:inherit;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 8px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.ep{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 10px 10px 14px;margin:8px 0}
+.ep.cur{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.ep .tx{flex:1;min-width:0;cursor:pointer}
+.ep .t{font-weight:600;line-height:1.3}
+.ep .s{color:var(--mute);font-size:13px;margin-top:2px;line-height:1.35}
+.ep .bar{height:4px;border-radius:2px;background:var(--line);margin-top:7px;overflow:hidden}
+.ep .bar i{display:block;height:100%;background:var(--acc)}
+.ep .bar i.done{background:var(--ok)}
+.ib{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;text-decoration:none;font-size:18px}
+.ib.play{background:var(--acc);border-color:var(--acc);color:#fff}
+.ib svg{width:20px;height:20px}
+.tip{font-size:13.5px;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0 4px}
+.tip b{color:var(--ink)}
+.empty{text-align:center;color:var(--mute);padding:30px 10px}
+/* player fixo */
+.player{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+.player .in{max-width:760px;margin:0 auto}
+.player .now{font-weight:600;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player .chap{color:var(--mute);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:19px}
+.seek{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute);font-variant-numeric:tabular-nums;margin:4px 0}
+.seek input{flex:1;accent-color:var(--acc)}
+.ctl{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.ctl .big{width:56px;height:56px}
+.ctl .big svg{width:26px;height:26px}
+.speed{font:inherit;font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;height:40px;min-width:58px;cursor:pointer}
+.small{font-size:12px;font-weight:600;flex-direction:column;gap:0;line-height:1}
+</style>
+</head>
+<body>
+<header>
+<h1>Áudios · Oficial de Justiça TJSP</h1>
+<div class="sub">Ouça com a tela apagada · voz automática · continua de onde parou</div>
+</header>
+<main>
+<div class="tabs"><button id="tFc" aria-pressed="true">Flashcards</button><button id="tLs" aria-pressed="false">Lei Seca</button></div>
+<div class="tip" id="tip">Toque num episódio para ouvir. Os flashcards fazem uma <b>pausa depois de cada pergunta</b> para você pensar. Use ⏮ e ⏭ para voltar ou pular um cartão/artigo, e 1× para mudar a velocidade. O botão <b>⬇</b> baixa o MP3 para ouvir sem internet em qualquer player.</div>
+<div id="list"><div class="empty">Carregando…</div></div>
+</main>
+<div class="player" id="pl" hidden>
+<div class="in">
+<div class="now" id="now"></div>
+<div class="chap" id="chap"></div>
+<div class="seek"><span id="cur">0:00</span><input id="rng" type="range" min="0" max="1000" value="0" aria-label="Posição"><span id="dur">0:00</span></div>
+<div class="ctl">
+<button class="speed" id="spd" aria-label="Velocidade">1×</button>
+<button class="ib" id="bPrev" aria-label="Cartão ou artigo anterior"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zM9.5 12 18 18V6z"/></svg></button>
+<button class="ib" id="bBack" aria-label="Voltar 15 segundos"><span class="small">↺<br>15</span></button>
+<button class="ib play big" id="bPlay" aria-label="Tocar"></button>
+<button class="ib" id="bFwd" aria-label="Avançar 30 segundos"><span class="small">↻<br>30</span></button>
+<button class="ib" id="bNext" aria-label="Próximo cartão ou artigo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
+<span style="width:58px"></span>
+</div>
+</div>
+</div>
+<audio id="au" preload="metadata"></audio>
+<script>
+(function(){
+var BASE="audio/";
+var PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+var DL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+var au=document.getElementById("au"),eps=[],cur=null,kind="fc",chapters={};
+var KEY="estudo-oj-audio";var st={pos:{},last:null,speed:1,kind:"fc"};
+try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function fmt(s){s=Math.max(0,Math.floor(s||0));var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0")}
+function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function list(){
+  var L=eps.filter(function(e){return e.kind===kind});
+  document.getElementById("tFc").setAttribute("aria-pressed",kind==="fc");document.getElementById("tLs").setAttribute("aria-pressed",kind==="ls");
+  if(!L.length){document.getElementById("list").innerHTML='<div class="empty">Nenhum episódio ainda.</div>';return}
+  document.getElementById("list").innerHTML=L.map(function(e){
+    var p=st.pos[e.id]||0,pct=Math.min(100,p/e.dur*100),done=pct>97;
+    return '<div class="ep'+(cur&&cur.id===e.id?' cur':'')+'"><div class="tx" data-id="'+e.id+'"><div class="t">'+esc(e.title.replace(/^(Flashcards|Lei Seca) · /,""))+'</div><div class="s">'+(e.sub?esc(e.sub)+' · ':'')+fmt(e.dur)+(p>5&&!done?' · parou em '+fmt(p):done?' · ouvido ✓':'')+'</div><div class="bar"><i class="'+(done?'done':'')+'" style="width:'+pct+'%"></i></div></div>'+
+      '<a class="ib" href="'+BASE+e.file+'" download aria-label="Baixar MP3">'+DL+'</a>'+
+      '<button class="ib play" data-play="'+e.id+'" aria-label="Tocar">'+(cur&&cur.id===e.id&&!au.paused?PAUSE:PLAY)+'</button></div>'}).join("");
+  document.querySelectorAll("[data-id],[data-play]").forEach(function(b){b.onclick=function(){var id=b.dataset.id||b.dataset.play;if(cur&&cur.id===id){toggle()}else{load(id,true)}}});
+}
+function setTab(k){kind=k;st.kind=k;save();list()}
+document.getElementById("tFc").onclick=function(){setTab("fc")};document.getElementById("tLs").onclick=function(){setTab("ls")};
+function loadChapters(e){chapters[e.id]=null;fetch(BASE+e.id+".chapters.json").then(function(r){return r.ok?r.json():null}).then(function(c){chapters[e.id]=c;showChap()}).catch(function(){})}
+function curChap(){var c=cur&&chapters[cur.id];if(!c)return -1;var t=au.currentTime,i=-1;for(var j=0;j<c.length;j++){if(c[j][0]<=t+0.3)i=j;else break}return i}
+function showChap(){var c=cur&&chapters[cur.id],i=curChap();document.getElementById("chap").textContent=i>-1?c[i][1]:""}
+function load(id,play){
+  var e=eps.filter(function(x){return x.id===id})[0];if(!e)return;cur=e;st.last=id;save();
+  au.src=BASE+e.file;au.playbackRate=st.speed;
+  var p=st.pos[id]||0;if(p>e.dur-5)p=0;
+  au.addEventListener("loadedmetadata",function once(){au.removeEventListener("loadedmetadata",once);au.currentTime=p;au.playbackRate=st.speed},{once:true});
+  document.getElementById("pl").hidden=false;document.getElementById("now").textContent=e.title;
+  loadChapters(e);
+  if("mediaSession" in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:e.title,artist:"Estudo OJ TJSP",album:e.kind==="fc"?"Flashcards":"Lei Seca",artwork:[{src:"icon-512.png",sizes:"512x512",type:"image/png"}]})}
+  if(play)au.play().catch(function(){});
+  list();
+}
+function toggle(){if(au.paused)au.play().catch(function(){});else au.pause()}
+function jumpChap(d){var c=cur&&chapters[cur.id];if(!c){au.currentTime=Math.max(0,au.currentTime+(d<0?-30:30));return}
+  var i=curChap();if(d<0&&i>-1&&au.currentTime-c[i][0]>3){au.currentTime=c[i][0];return}var j=Math.max(0,Math.min(c.length-1,i+d));au.currentTime=c[j][0]}
+function nextEp(){var L=eps.filter(function(e){return e.kind===cur.kind}),i=L.indexOf(cur);if(i>-1&&i<L.length-1)load(L[i+1].id,true)}
+document.getElementById("bPlay").onclick=toggle;
+document.getElementById("bBack").onclick=function(){au.currentTime=Math.max(0,au.currentTime-15)};
+document.getElementById("bFwd").onclick=function(){au.currentTime=Math.min(au.duration||1e9,au.currentTime+30)};
+document.getElementById("bPrev").onclick=function(){jumpChap(-1)};
+document.getElementById("bNext").onclick=function(){jumpChap(1)};
+var SP=[1,1.25,1.5,1.75,2,0.85];
+var spd=document.getElementById("spd");spd.textContent=String(st.speed).replace(".",",")+"×";
+spd.onclick=function(){var i=SP.indexOf(st.speed);st.speed=SP[(i+1)%SP.length];au.playbackRate=st.speed;spd.textContent=String(st.speed).replace(".",",")+"×";save()};
+var rng=document.getElementById("rng"),drag=false;
+rng.oninput=function(){drag=true;document.getElementById("cur").textContent=fmt(rng.value/1000*(au.duration||0))};
+rng.onchange=function(){au.currentTime=rng.value/1000*(au.duration||0);drag=false};
+var lastSave=0;
+au.addEventListener("timeupdate",function(){
+  if(!drag&&au.duration){rng.value=au.currentTime/au.duration*1000}
+  document.getElementById("cur").textContent=fmt(au.currentTime);document.getElementById("dur").textContent=fmt(au.duration);
+  showChap();
+  if(cur&&Date.now()-lastSave>3000){st.pos[cur.id]=au.currentTime;save();lastSave=Date.now()}
+});
+au.addEventListener("play",function(){document.getElementById("bPlay").innerHTML=PAUSE;list()});
+au.addEventListener("pause",function(){document.getElementById("bPlay").innerHTML=PLAY;if(cur){st.pos[cur.id]=au.currentTime;save()}list()});
+au.addEventListener("ended",function(){if(cur){st.pos[cur.id]=cur.dur;save()}nextEp()});
+document.getElementById("bPlay").innerHTML=PLAY;
+if("mediaSession" in navigator){
+  var ms=navigator.mediaSession;
+  ms.setActionHandler("play",function(){au.play()});ms.setActionHandler("pause",function(){au.pause()});
+  ms.setActionHandler("seekbackward",function(){au.currentTime=Math.max(0,au.currentTime-15)});
+  ms.setActionHandler("seekforward",function(){au.currentTime=au.currentTime+30});
+  try{ms.setActionHandler("previoustrack",function(){jumpChap(-1)});ms.setActionHandler("nexttrack",function(){jumpChap(1)})}catch(e){}
+}
+fetch(BASE+"episodes.json").then(function(r){return r.json()}).then(function(d){
+  eps=d.sort(function(a,b){return a.kind===b.kind?a.id.localeCompare(b.id):(a.kind==="fc"?-1:1)});
+  kind=st.kind||"fc";list();if(st.last)load(st.last,false);
+}).catch(function(){document.getElementById("list").innerHTML='<div class="empty">Não foi possível carregar a lista de áudios. Verifique a internet.</div>'});
+})();
+</script>
+</body>
+</html>

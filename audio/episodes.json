@@ -1,0 +1,342 @@
+[
+ {
+  "id": "fc-01-lingua-portuguesa",
+  "kind": "fc",
+  "title": "Flashcards · Língua Portuguesa",
+  "sub": "",
+  "file": "fc-01-lingua-portuguesa.mp3",
+  "dur": 849,
+  "size": 5100495,
+  "secs": 102
+ },
+ {
+  "id": "fc-02-direito-penal",
+  "kind": "fc",
+  "title": "Flashcards · Direito Penal",
+  "sub": "",
+  "file": "fc-02-direito-penal.mp3",
+  "dur": 1868,
+  "size": 11218025,
+  "secs": 53
+ },
+ {
+  "id": "fc-03-processo-penal",
+  "kind": "fc",
+  "title": "Flashcards · Processo Penal",
+  "sub": "",
+  "file": "fc-03-processo-penal.mp3",
+  "dur": 1990,
+  "size": 11947649,
+  "secs": 248
+ },
+ {
+  "id": "fc-04-processo-civil",
+  "kind": "fc",
+  "title": "Flashcards · Processo Civil",
+  "sub": "",
+  "file": "fc-04-processo-civil.mp3",
+  "dur": 4248,
+  "size": 25505892,
+  "secs": 516
+ },
+ {
+  "id": "fc-05-direito-constitucional",
+  "kind": "fc",
+  "title": "Flashcards · Direito Constitucional",
+  "sub": "",
+  "file": "fc-05-direito-constitucional.mp3",
+  "dur": 1468,
+  "size": 8814675,
+  "secs": 183
+ },
+ {
+  "id": "fc-06-direito-administrativo",
+  "kind": "fc",
+  "title": "Flashcards · Direito Administrativo",
+  "sub": "",
+  "file": "fc-06-direito-administrativo.mp3",
+  "dur": 822,
+  "size": 4935491,
+  "secs": 101
+ },
+ {
+  "id": "fc-07-direito-civil",
+  "kind": "fc",
+  "title": "Flashcards · Direito Civil",
+  "sub": "",
+  "file": "fc-07-direito-civil.mp3",
+  "dur": 2481,
+  "size": 14891656,
+  "secs": 300
+ },
+ {
+  "id": "fc-08-legislacao-especial",
+  "kind": "fc",
+  "title": "Flashcards · Legislação Especial",
+  "sub": "",
+  "file": "fc-08-legislacao-especial.mp3",
+  "dur": 679,
+  "size": 4076055,
+  "secs": 87
+ },
+ {
+  "id": "fc-09-estatuto-da-pessoa-com-deficiencia",
+  "kind": "fc",
+  "title": "Flashcards · Estatuto da Pessoa com Deficiência",
+  "sub": "",
+  "file": "fc-09-estatuto-da-pessoa-com-deficiencia.mp3",
+  "dur": 696,
+  "size": 4177305,
+  "secs": 82
+ },
+ {
+  "id": "fc-10-matematica-e-raciocinio-logico",
+  "kind": "fc",
+  "title": "Flashcards · Matemática e Raciocínio Lógico",
+  "sub": "",
+  "file": "fc-10-matematica-e-raciocinio-logico.mp3",
+  "dur": 546,
+  "size": 3281084,
+  "secs": 60
+ },
+ {
+  "id": "fc-11-informatica",
+  "kind": "fc",
+  "title": "Flashcards · Informática",
+  "sub": "",
+  "file": "fc-11-informatica.mp3",
+  "dur": 360,
+  "size": 2162580,
+  "secs": 49
+ },
+ {
+  "id": "fc-12-normas-da-corregedoria-nscgj",
+  "kind": "fc",
+  "title": "Flashcards · Normas da Corregedoria (NSCGJ)",
+  "sub": "",
+  "file": "fc-12-normas-da-corregedoria-nscgj.mp3",
+  "dur": 3651,
+  "size": 21922505,
+  "secs": 444
+ },
+ {
+  "id": "ls-01-direito-penal-p1",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Penal · Parte 1 de 2",
+  "sub": "Código Penal, Art. 1º a 154",
+  "file": "ls-01-direito-penal-p1.mp3",
+  "dur": 2537,
+  "size": 15229911,
+  "secs": 355
+ },
+ {
+  "id": "ls-02-direito-penal-p2",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Penal · Parte 2 de 2",
+  "sub": "Código Penal, Art. 293 a 359",
+  "file": "ls-02-direito-penal-p2.mp3",
+  "dur": 2440,
+  "size": 14646868,
+  "secs": 331
+ },
+ {
+  "id": "ls-03-direito-processual-penal-p1",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Processual Penal · Parte 1 de 3",
+  "sub": "Código de Processo Penal, Art. 24 a 224",
+  "file": "ls-03-direito-processual-penal-p1.mp3",
+  "dur": 2440,
+  "size": 14648741,
+  "secs": 319
+ },
+ {
+  "id": "ls-04-direito-processual-penal-p2",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Processual Penal · Parte 2 de 3",
+  "sub": "Código de Processo Penal, Art. 225 a 446",
+  "file": "ls-04-direito-processual-penal-p2.mp3",
+  "dur": 2561,
+  "size": 15377549,
+  "secs": 339
+ },
+ {
+  "id": "ls-05-direito-processual-penal-p3",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Processual Penal · Parte 3 de 3",
+  "sub": "Código de Processo Penal; Lei nº 9.099/1995 – Juizados Especiais Criminais",
+  "file": "ls-05-direito-processual-penal-p3.mp3",
+  "dur": 1535,
+  "size": 9216818,
+  "secs": 212
+ },
+ {
+  "id": "ls-06-direito-processual-civil-p1",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Processual Civil · Parte 1 de 5",
+  "sub": "Código de Processo Civil, Art. 1º a 81",
+  "file": "ls-06-direito-processual-civil-p1.mp3",
+  "dur": 2452,
+  "size": 14718394,
+  "secs": 328
+ },
+ {
+  "id": "ls-07-direito-processual-civil-p2",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Processual Civil · Parte 2 de 5",
+  "sub": "Código de Processo Civil, Art. 82 a 179",
+  "file": "ls-07-direito-processual-civil-p2.mp3",
+  "dur": 2452,
+  "size": 14720133,
+  "secs": 334
+ },
+ {
+  "id": "ls-08-direito-processual-civil-p3",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Processual Civil · Parte 3 de 5",
+  "sub": "Código de Processo Civil, Art. 180 a 241",
+  "file": "ls-08-direito-processual-civil-p3.mp3",
+  "dur": 2466,
+  "size": 14805392,
+  "secs": 337
+ },
+ {
+  "id": "ls-09-direito-processual-civil-p4",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Processual Civil · Parte 4 de 5",
+  "sub": "Código de Processo Civil, Art. 242 a 536",
+  "file": "ls-09-direito-processual-civil-p4.mp3",
+  "dur": 2438,
+  "size": 14631370,
+  "secs": 325
+ },
+ {
+  "id": "ls-10-direito-processual-civil-p5",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Processual Civil · Parte 5 de 5",
+  "sub": "Código de Processo Civil; Lei nº 9.099/1995 – Juizados Especiais Cíveis",
+  "file": "ls-10-direito-processual-civil-p5.mp3",
+  "dur": 2942,
+  "size": 17661919,
+  "secs": 397
+ },
+ {
+  "id": "ls-11-direito-constitucional-p1",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Constitucional · Parte 1 de 3",
+  "sub": "Constituição Federal de 1988, Art. 1º a 16",
+  "file": "ls-11-direito-constitucional-p1.mp3",
+  "dur": 2373,
+  "size": 14238389,
+  "secs": 333
+ },
+ {
+  "id": "ls-12-direito-constitucional-p2",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Constitucional · Parte 2 de 3",
+  "sub": "Constituição Federal de 1988, Art. 18 a 93",
+  "file": "ls-12-direito-constitucional-p2.mp3",
+  "dur": 2250,
+  "size": 13499626,
+  "secs": 306
+ },
+ {
+  "id": "ls-13-direito-constitucional-p3",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Constitucional · Parte 3 de 3",
+  "sub": "Constituição Federal de 1988, Art. 94 a 134",
+  "file": "ls-13-direito-constitucional-p3.mp3",
+  "dur": 969,
+  "size": 5814428,
+  "secs": 127
+ },
+ {
+  "id": "ls-14-direito-administrativo",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Administrativo",
+  "sub": "Estatuto dos Funcionários Públicos Civis do Estado de SP; Lei de Improbidade Administrativa",
+  "file": "ls-14-direito-administrativo.mp3",
+  "dur": 1430,
+  "size": 8586914,
+  "secs": 191
+ },
+ {
+  "id": "ls-15-direito-civil-p1",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Civil · Parte 1 de 3",
+  "sub": "Lei de Introdução às Normas do Direito Brasileiro; Código Civil",
+  "file": "ls-15-direito-civil-p1.mp3",
+  "dur": 2380,
+  "size": 14290157,
+  "secs": 321
+ },
+ {
+  "id": "ls-16-direito-civil-p2",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Civil · Parte 2 de 3",
+  "sub": "Código Civil, Art. 50 a 187",
+  "file": "ls-16-direito-civil-p2.mp3",
+  "dur": 2524,
+  "size": 15150952,
+  "secs": 330
+ },
+ {
+  "id": "ls-17-direito-civil-p3",
+  "kind": "ls",
+  "title": "Lei Seca · Direito Civil · Parte 3 de 3",
+  "sub": "Código Civil, Art. 188 a 1.997",
+  "file": "ls-17-direito-civil-p3.mp3",
+  "dur": 1926,
+  "size": 11564643,
+  "secs": 265
+ },
+ {
+  "id": "ls-18-legislacao-especial-p1",
+  "kind": "ls",
+  "title": "Lei Seca · Legislação Especial · Parte 1 de 4",
+  "sub": "Lei de Execução Fiscal; Resolução CNJ nº 354/2020; Lei Estadual nº 11.608/2003 – Taxa Judiciária; Normas de Serviço da Corregedoria Geral da Justiça – Tomo I",
+  "file": "ls-18-legislacao-especial-p1.mp3",
+  "dur": 2470,
+  "size": 14828721,
+  "secs": 333
+ },
+ {
+  "id": "ls-19-legislacao-especial-p2",
+  "kind": "ls",
+  "title": "Lei Seca · Legislação Especial · Parte 2 de 4",
+  "sub": "Normas de Serviço da Corregedoria Geral da Justiça – Tomo I, Art. 410 a 1.009",
+  "file": "ls-19-legislacao-especial-p2.mp3",
+  "dur": 2312,
+  "size": 13874782,
+  "secs": 309
+ },
+ {
+  "id": "ls-20-legislacao-especial-p3",
+  "kind": "ls",
+  "title": "Lei Seca · Legislação Especial · Parte 3 de 4",
+  "sub": "Normas de Serviço da Corregedoria Geral da Justiça – Tomo I, Art. 1.010 a 1.032",
+  "file": "ls-20-legislacao-especial-p3.mp3",
+  "dur": 2289,
+  "size": 13739369,
+  "secs": 307
+ },
+ {
+  "id": "ls-21-legislacao-especial-p4",
+  "kind": "ls",
+  "title": "Lei Seca · Legislação Especial · Parte 4 de 4",
+  "sub": "Normas de Serviço da Corregedoria Geral da Justiça – Tomo I, Art. 1.033 a 1.247",
+  "file": "ls-21-legislacao-especial-p4.mp3",
+  "dur": 2857,
+  "size": 17152696,
+  "secs": 232
+ },
+ {
+  "id": "ls-22-estatuto-da-pessoa-com-deficiencia",
+  "kind": "ls",
+  "title": "Lei Seca · Estatuto da Pessoa com Deficiência",
+  "sub": "Lei nº 13.146/2015, Art. 1º a 87",
+  "file": "ls-22-estatuto-da-pessoa-com-deficiencia.mp3",
+  "dur": 1956,
+  "size": 11741940,
+  "secs": 175
+ }
+]

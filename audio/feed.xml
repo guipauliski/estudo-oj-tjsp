@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel><title>Estudo OJ TJSP</title><link>https://guipauliski.github.io/estudo-oj-tjsp/</link><language>pt-br</language>
+<description>Flashcards e lei seca para o concurso de Oficial de Justiça do TJSP, em áudio.</description>
+<itunes:author>Estudo OJ TJSP</itunes:author><itunes:type>serial</itunes:type><itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://guipauliski.github.io/estudo-oj-tjsp/icon-512.png"/><itunes:block>Yes</itunes:block>
+<item><title>Flashcards · Língua Portuguesa</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-01-lingua-portuguesa.mp3" length="5100495" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-01-lingua-portuguesa</guid><pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<itunes:duration>849</itunes:duration><itunes:episode>1</itunes:episode></item>
+<item><title>Flashcards · Direito Penal</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-02-direito-penal.mp3" length="11218025" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-02-direito-penal</guid><pubDate>Tue, 01 Dec 2026 12:01:00 +0000</pubDate>
+<itunes:duration>1868</itunes:duration><itunes:episode>2</itunes:episode></item>
+<item><title>Flashcards · Processo Penal</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-03-processo-penal.mp3" length="11947649" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-03-processo-penal</guid><pubDate>Tue, 01 Dec 2026 12:02:00 +0000</pubDate>
+<itunes:duration>1990</itunes:duration><itunes:episode>3</itunes:episode></item>
+<item><title>Flashcards · Processo Civil</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-04-processo-civil.mp3" length="25505892" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-04-processo-civil</guid><pubDate>Tue, 01 Dec 2026 12:03:00 +0000</pubDate>
+<itunes:duration>4248</itunes:duration><itunes:episode>4</itunes:episode></item>
+<item><title>Flashcards · Direito Constitucional</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-05-direito-constitucional.mp3" length="8814675" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-05-direito-constitucional</guid><pubDate>Tue, 01 Dec 2026 12:04:00 +0000</pubDate>
+<itunes:duration>1468</itunes:duration><itunes:episode>5</itunes:episode></item>
+<item><title>Flashcards · Direito Administrativo</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-06-direito-administrativo.mp3" length="4935491" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-06-direito-administrativo</guid><pubDate>Tue, 01 Dec 2026 12:05:00 +0000</pubDate>
+<itunes:duration>822</itunes:duration><itunes:episode>6</itunes:episode></item>
+<item><title>Flashcards · Direito Civil</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-07-direito-civil.mp3" length="14891656" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-07-direito-civil</guid><pubDate>Tue, 01 Dec 2026 12:06:00 +0000</pubDate>
+<itunes:duration>2481</itunes:duration><itunes:episode>7</itunes:episode></item>
+<item><title>Flashcards · Legislação Especial</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-08-legislacao-especial.mp3" length="4076055" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-08-legislacao-especial</guid><pubDate>Tue, 01 Dec 2026 12:07:00 +0000</pubDate>
+<itunes:duration>679</itunes:duration><itunes:episode>8</itunes:episode></item>
+<item><title>Flashcards · Estatuto da Pessoa com Deficiência</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-09-estatuto-da-pessoa-com-deficiencia.mp3" length="4177305" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-09-estatuto-da-pessoa-com-deficiencia</guid><pubDate>Tue, 01 Dec 2026 12:08:00 +0000</pubDate>
+<itunes:duration>696</itunes:duration><itunes:episode>9</itunes:episode></item>
+<item><title>Flashcards · Matemática e Raciocínio Lógico</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-10-matematica-e-raciocinio-logico.mp3" length="3281084" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-10-matematica-e-raciocinio-logico</guid><pubDate>Tue, 01 Dec 2026 12:09:00 +0000</pubDate>
+<itunes:duration>546</itunes:duration><itunes:episode>10</itunes:episode></item>
+<item><title>Flashcards · Informática</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-11-informatica.mp3" length="2162580" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-11-informatica</guid><pubDate>Tue, 01 Dec 2026 12:10:00 +0000</pubDate>
+<itunes:duration>360</itunes:duration><itunes:episode>11</itunes:episode></item>
+<item><title>Flashcards · Normas da Corregedoria (NSCGJ)</title><description>Pergunta, pausa para pensar e resposta.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/fc-12-normas-da-corregedoria-nscgj.mp3" length="21922505" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-fc-12-normas-da-corregedoria-nscgj</guid><pubDate>Tue, 01 Dec 2026 12:11:00 +0000</pubDate>
+<itunes:duration>3651</itunes:duration><itunes:episode>12</itunes:episode></item>
+<item><title>Lei Seca · Direito Penal · Parte 1 de 2</title><description>Código Penal, Art. 1º a 154 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-01-direito-penal-p1.mp3" length="15229911" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-01-direito-penal-p1</guid><pubDate>Tue, 01 Dec 2026 12:12:00 +0000</pubDate>
+<itunes:duration>2537</itunes:duration><itunes:episode>13</itunes:episode></item>
+<item><title>Lei Seca · Direito Penal · Parte 2 de 2</title><description>Código Penal, Art. 293 a 359 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-02-direito-penal-p2.mp3" length="14646868" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-02-direito-penal-p2</guid><pubDate>Tue, 01 Dec 2026 12:13:00 +0000</pubDate>
+<itunes:duration>2440</itunes:duration><itunes:episode>14</itunes:episode></item>
+<item><title>Lei Seca · Direito Processual Penal · Parte 1 de 3</title><description>Código de Processo Penal, Art. 24 a 224 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-03-direito-processual-penal-p1.mp3" length="14648741" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-03-direito-processual-penal-p1</guid><pubDate>Tue, 01 Dec 2026 12:14:00 +0000</pubDate>
+<itunes:duration>2440</itunes:duration><itunes:episode>15</itunes:episode></item>
+<item><title>Lei Seca · Direito Processual Penal · Parte 2 de 3</title><description>Código de Processo Penal, Art. 225 a 446 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-04-direito-processual-penal-p2.mp3" length="15377549" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-04-direito-processual-penal-p2</guid><pubDate>Tue, 01 Dec 2026 12:15:00 +0000</pubDate>
+<itunes:duration>2561</itunes:duration><itunes:episode>16</itunes:episode></item>
+<item><title>Lei Seca · Direito Processual Penal · Parte 3 de 3</title><description>Código de Processo Penal; Lei nº 9.099/1995 – Juizados Especiais Criminais · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-05-direito-processual-penal-p3.mp3" length="9216818" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-05-direito-processual-penal-p3</guid><pubDate>Tue, 01 Dec 2026 12:16:00 +0000</pubDate>
+<itunes:duration>1535</itunes:duration><itunes:episode>17</itunes:episode></item>
+<item><title>Lei Seca · Direito Processual Civil · Parte 1 de 5</title><description>Código de Processo Civil, Art. 1º a 81 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-06-direito-processual-civil-p1.mp3" length="14718394" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-06-direito-processual-civil-p1</guid><pubDate>Tue, 01 Dec 2026 12:17:00 +0000</pubDate>
+<itunes:duration>2452</itunes:duration><itunes:episode>18</itunes:episode></item>
+<item><title>Lei Seca · Direito Processual Civil · Parte 2 de 5</title><description>Código de Processo Civil, Art. 82 a 179 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-07-direito-processual-civil-p2.mp3" length="14720133" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-07-direito-processual-civil-p2</guid><pubDate>Tue, 01 Dec 2026 12:18:00 +0000</pubDate>
+<itunes:duration>2452</itunes:duration><itunes:episode>19</itunes:episode></item>
+<item><title>Lei Seca · Direito Processual Civil · Parte 3 de 5</title><description>Código de Processo Civil, Art. 180 a 241 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-08-direito-processual-civil-p3.mp3" length="14805392" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-08-direito-processual-civil-p3</guid><pubDate>Tue, 01 Dec 2026 12:19:00 +0000</pubDate>
+<itunes:duration>2466</itunes:duration><itunes:episode>20</itunes:episode></item>
+<item><title>Lei Seca · Direito Processual Civil · Parte 4 de 5</title><description>Código de Processo Civil, Art. 242 a 536 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-09-direito-processual-civil-p4.mp3" length="14631370" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-09-direito-processual-civil-p4</guid><pubDate>Tue, 01 Dec 2026 12:20:00 +0000</pubDate>
+<itunes:duration>2438</itunes:duration><itunes:episode>21</itunes:episode></item>
+<item><title>Lei Seca · Direito Processual Civil · Parte 5 de 5</title><description>Código de Processo Civil; Lei nº 9.099/1995 – Juizados Especiais Cíveis · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-10-direito-processual-civil-p5.mp3" length="17661919" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-10-direito-processual-civil-p5</guid><pubDate>Tue, 01 Dec 2026 12:21:00 +0000</pubDate>
+<itunes:duration>2942</itunes:duration><itunes:episode>22</itunes:episode></item>
+<item><title>Lei Seca · Direito Constitucional · Parte 1 de 3</title><description>Constituição Federal de 1988, Art. 1º a 16 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-11-direito-constitucional-p1.mp3" length="14238389" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-11-direito-constitucional-p1</guid><pubDate>Tue, 01 Dec 2026 12:22:00 +0000</pubDate>
+<itunes:duration>2373</itunes:duration><itunes:episode>23</itunes:episode></item>
+<item><title>Lei Seca · Direito Constitucional · Parte 2 de 3</title><description>Constituição Federal de 1988, Art. 18 a 93 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-12-direito-constitucional-p2.mp3" length="13499626" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-12-direito-constitucional-p2</guid><pubDate>Tue, 01 Dec 2026 12:23:00 +0000</pubDate>
+<itunes:duration>2250</itunes:duration><itunes:episode>24</itunes:episode></item>
+<item><title>Lei Seca · Direito Constitucional · Parte 3 de 3</title><description>Constituição Federal de 1988, Art. 94 a 134 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-13-direito-constitucional-p3.mp3" length="5814428" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-13-direito-constitucional-p3</guid><pubDate>Tue, 01 Dec 2026 12:24:00 +0000</pubDate>
+<itunes:duration>969</itunes:duration><itunes:episode>25</itunes:episode></item>
+<item><title>Lei Seca · Direito Administrativo</title><description>Estatuto dos Funcionários Públicos Civis do Estado de SP; Lei de Improbidade Administrativa · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-14-direito-administrativo.mp3" length="8586914" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-14-direito-administrativo</guid><pubDate>Tue, 01 Dec 2026 12:25:00 +0000</pubDate>
+<itunes:duration>1430</itunes:duration><itunes:episode>26</itunes:episode></item>
+<item><title>Lei Seca · Direito Civil · Parte 1 de 3</title><description>Lei de Introdução às Normas do Direito Brasileiro; Código Civil · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-15-direito-civil-p1.mp3" length="14290157" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-15-direito-civil-p1</guid><pubDate>Tue, 01 Dec 2026 12:26:00 +0000</pubDate>
+<itunes:duration>2380</itunes:duration><itunes:episode>27</itunes:episode></item>
+<item><title>Lei Seca · Direito Civil · Parte 2 de 3</title><description>Código Civil, Art. 50 a 187 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-16-direito-civil-p2.mp3" length="15150952" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-16-direito-civil-p2</guid><pubDate>Tue, 01 Dec 2026 12:27:00 +0000</pubDate>
+<itunes:duration>2524</itunes:duration><itunes:episode>28</itunes:episode></item>
+<item><title>Lei Seca · Direito Civil · Parte 3 de 3</title><description>Código Civil, Art. 188 a 1.997 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-17-direito-civil-p3.mp3" length="11564643" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-17-direito-civil-p3</guid><pubDate>Tue, 01 Dec 2026 12:28:00 +0000</pubDate>
+<itunes:duration>1926</itunes:duration><itunes:episode>29</itunes:episode></item>
+<item><title>Lei Seca · Legislação Especial · Parte 1 de 4</title><description>Lei de Execução Fiscal; Resolução CNJ nº 354/2020; Lei Estadual nº 11.608/2003 – Taxa Judiciária; Normas de Serviço da Corregedoria Geral da Justiça – Tomo I · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-18-legislacao-especial-p1.mp3" length="14828721" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-18-legislacao-especial-p1</guid><pubDate>Tue, 01 Dec 2026 12:29:00 +0000</pubDate>
+<itunes:duration>2470</itunes:duration><itunes:episode>30</itunes:episode></item>
+<item><title>Lei Seca · Legislação Especial · Parte 2 de 4</title><description>Normas de Serviço da Corregedoria Geral da Justiça – Tomo I, Art. 410 a 1.009 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-19-legislacao-especial-p2.mp3" length="13874782" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-19-legislacao-especial-p2</guid><pubDate>Tue, 01 Dec 2026 12:30:00 +0000</pubDate>
+<itunes:duration>2312</itunes:duration><itunes:episode>31</itunes:episode></item>
+<item><title>Lei Seca · Legislação Especial · Parte 3 de 4</title><description>Normas de Serviço da Corregedoria Geral da Justiça – Tomo I, Art. 1.010 a 1.032 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-20-legislacao-especial-p3.mp3" length="13739369" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-20-legislacao-especial-p3</guid><pubDate>Tue, 01 Dec 2026 12:31:00 +0000</pubDate>
+<itunes:duration>2289</itunes:duration><itunes:episode>32</itunes:episode></item>
+<item><title>Lei Seca · Legislação Especial · Parte 4 de 4</title><description>Normas de Serviço da Corregedoria Geral da Justiça – Tomo I, Art. 1.033 a 1.247 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-21-legislacao-especial-p4.mp3" length="17152696" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-21-legislacao-especial-p4</guid><pubDate>Tue, 01 Dec 2026 12:32:00 +0000</pubDate>
+<itunes:duration>2857</itunes:duration><itunes:episode>33</itunes:episode></item>
+<item><title>Lei Seca · Estatuto da Pessoa com Deficiência</title><description>Lei nº 13.146/2015, Art. 1º a 87 · Texto literal da lei, com exemplos práticos.</description>
+<enclosure url="https://guipauliski.github.io/estudo-oj-tjsp/audio/ls-22-estatuto-da-pessoa-com-deficiencia.mp3" length="11741940" type="audio/mpeg"/>
+<guid isPermaLink="false">estudo-oj-ls-22-estatuto-da-pessoa-com-deficiencia</guid><pubDate>Tue, 01 Dec 2026 12:33:00 +0000</pubDate>
+<itunes:duration>1956</itunes:duration><itunes:episode>34</itunes:episode></item>
+</channel></rss>

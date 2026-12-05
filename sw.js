@@ -1,6 +1,6 @@
 // Guarda tudo no aparelho para o app abrir sem internet.
 // Ao atualizar o conteúdo, troque a versão abaixo para o celular baixar de novo.
-const CACHE = 'estudo-oj-v3';
+const CACHE = 'estudo-oj-v4';
 const FILES = [
   './',
   'index.html',
@@ -29,7 +29,10 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   // os áudios (MP3 e listas) vêm sempre da internet; não ficam guardados no app
-  if (new URL(e.request.url).pathname.includes('/audio/')) return;
+  const path = new URL(e.request.url).pathname;
+  if (path.includes('/audio/')) return;
+  // a aba Plano tem o próprio service worker (plataforma/sw.js)
+  if (path.includes('/plataforma/')) return;
   e.respondWith(
     caches.match(e.request, { ignoreSearch: true }).then(hit => hit || fetch(e.request))
   );
